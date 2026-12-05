@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2026 행신고 디지털 창작 작품 전시회의 여섯 작품관을 둘러보세요.">
+  <meta name="theme-color" content="#101016">
+  <title>2026 행신고 디지털 창작 작품 전시회</title>
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="galleries/game.js" defer></script>
+  <script src="galleries/web-app.js" defer></script>
+  <script src="galleries/virtual-world.js" defer></script>
+  <script src="galleries/ai-art.js" defer></script>
+  <script src="galleries/motion.js" defer></script>
+  <script src="galleries/personal-brand.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">본문으로 이동</a>
+  <div class="shell">
+    <header class="masthead">
+      <a class="home-link" href="./"><img src="images/mark.svg" alt="" width="33" height="33">행신고등학교</a>
+      <span class="masthead-en" lang="en">DIGITAL CREATION EXHIBITION <b>2026</b></span>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot">
+      <span id="foot-note">카드를 터치해 작품관을 둘러보세요.</span>
+      <span class="foot-secondary">대표 이미지는 전시 예시입니다.</span>
+    </footer>
+  </div>
+  <dialog class="showcase" aria-label="작품 자동 소개">
+    <div class="showcase-bar">
+      <span class="showcase-exhibition">2026 행신고 디지털 창작 작품 전시회</span>
+      <button class="showcase-exit" type="button" autofocus>작품관 둘러보기</button>
+    </div>
+    <div class="showcase-stage">
+      <img class="showcase-image" alt="">
+      <div class="showcase-caption">
+        <p class="showcase-label"></p>
+        <h2 class="showcase-title"></h2>
+        <p class="showcase-credit"></p>
+      </div>
+    </div>
+  </dialog>
+  <noscript>작품관을 표시하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</body>
+</html>
