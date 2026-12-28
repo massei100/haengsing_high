@@ -1,0 +1,1 @@
+const themeImages={"pixel": "themes/pixel.png", "paper": "themes/paper.png", "metal": "themes/metal.png", "clay": "themes/clay.png", "ink": "themes/ink.png"};

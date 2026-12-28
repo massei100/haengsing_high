@@ -13,14 +13,23 @@
       image: work.thumbnail,
       label: gallery.title,
       title: work.title,
-      credit: work.author,
+      credit: work.author+'  ·  '+work.category,
     })));
-  const slides = works.length ? works : window.exhibitionGalleries.map(gallery => ({
-    image: gallery.cover,
-    label: '전시 예시 이미지',
-    title: gallery.title,
-    credit: gallery.tagline,
-  }));
+  // 게임과 나머지 네 작품관을 번갈아 보여 주고 모든 작품을 한 번씩 소개한다.
+  const rooms = window.exhibitionGalleries;
+  const gameTitle = rooms.find(g => g.id === 'game').title;
+  const games = works.filter(work => work.label === gameTitle);
+  const otherRooms = rooms.filter(g => g.id !== 'game').map(g => works.filter(w => w.label === g.title));
+  const slides = [];
+  while (games.length || otherRooms.some(room => room.length)) {
+    for (const room of otherRooms) {
+      if (games.length) slides.push(games.shift());
+      if (room.length) slides.push(room.shift());
+    }
+  }
+  if (!slides.length) {
+    slides.push(...rooms.map(g => ({image:g.cover,label:'전시 예시 이미지',title:g.title,credit:g.tagline})));
+  }
   let index = 0;
   let idleTimer;
   let slideTimer;
@@ -46,7 +55,7 @@
 
   function scheduleIdle() {
     clearTimeout(idleTimer);
-    if (dialog.open || document.hidden || !slides.length) return;
+    if (dialog.open || document.hidden || !slides.length || document.querySelector('main.piece-view')) return;
     idleTimer = setTimeout(() => {
       showSlide();
       dialog.showModal();
@@ -71,5 +80,7 @@
     scheduleIdle();
     scheduleSlide();
   });
+  window.addEventListener('hashchange', scheduleIdle);
+  document.addEventListener('themechanged',scheduleIdle);
   scheduleIdle();
 })();

@@ -12,14 +12,6 @@ function element(tag, className, content) {
   return node;
 }
 
-function cover(gallery) {
-  const image = element('img', 'cover');
-  image.src = gallery.cover;
-  image.alt = '';
-  image.decoding = 'async';
-  return image;
-}
-
 function englishLabel(gallery) {
   const label = element('span', 'gallery-en', gallery.english);
   label.lang = 'en';
@@ -31,7 +23,7 @@ function galleryCard(gallery) {
   card.href = '#' + gallery.id;
   card.style.setProperty('--room-color', gallery.color);
   const media = element('div', 'card-media');
-  media.append(cover(gallery));
+  media.append(themeArt(gallery));
   const caption = element('div', 'card-caption');
   caption.append(
     englishLabel(gallery),
@@ -47,102 +39,211 @@ function renderHome() {
   const intro = element('div', 'intro');
   intro.append(
     element('p', 'exhibition-title', exhibitionTitle),
-    element('h1', 'hero-title', '상상에서 창작으로'),
+    element('h1', 'hero-title', '상상에서'),
   );
+  intro.querySelector('h1').append(element('span','hero-end','창작으로'));
   const grid = element('nav', 'gallery-grid');
   grid.setAttribute('aria-label', '전시 작품관');
-  grid.append(...galleries.map(galleryCard));
+  grid.append(intro,...galleries.map(galleryCard));
   main.className = 'home-view';
-  main.replaceChildren(intro, grid);
+  main.replaceChildren(grid);
   footNote.textContent = '카드를 터치해 작품관을 둘러보세요.';
   homeLink.setAttribute('aria-current', 'page');
   document.title = exhibitionTitle;
 }
 
-function workUrl(work) {
-  if (!work.title?.trim() || !work.url?.trim()) return null;
-  let url;
-  try {
-    url = new URL(work.url, document.baseURI);
-  } catch {
-    return null;
-  }
-  return ['https:', 'http:'].includes(url.protocol) ? url.href : null;
-}
-
-function workCard(work) {
-  const url = workUrl(work);
-  if (!url) return null;
-
-  const item = element('li', 'work');
-  const link = element('a', 'work-link');
-  link.href = url;
-  if (work.thumbnail) {
-    const thumbnail = element('img', 'work-thumbnail');
-    thumbnail.src = work.thumbnail;
-    thumbnail.alt = '';
-    thumbnail.loading = 'lazy';
-    link.append(thumbnail);
-  }
-  const caption = element('div', 'work-caption');
-  caption.append(element('h3', 'work-title', work.title));
-  if (work.author) caption.append(element('p', 'work-author', work.author));
-  link.append(caption);
+function workCard(work,index) {
+  const item=element('li','work');
+  const link=element('a','work-link');
+  link.href=location.hash+'/'+(index+1);
+  const thumbnail=element('img','work-thumbnail');
+  thumbnail.src=work.thumbnail;
+  thumbnail.alt='';
+  const caption=element('div','work-caption');
+  caption.append(element('h2','work-title',work.title),element('p','work-author',work.author+'  ·  '+work.category));
+  link.append(thumbnail,caption);
   item.append(link);
   return item;
 }
-
+function backTo(hash,label) {
+  const back=element('a','back-link',label);
+  back.href=hash;
+  return back;
+}
 function renderGallery(gallery) {
-  const back = element('a', 'back-link', '전체 작품관');
-  back.href = '#home';
-  const intro = element('section', 'room-intro');
-  intro.style.setProperty('--room-color', gallery.color);
-  const copy = element('div', 'room-copy');
-  copy.append(
-    englishLabel(gallery),
-    element('h1', 'room-title', gallery.title),
-    element('p', 'room-tagline', gallery.tagline),
-    element('p', 'room-description', gallery.description),
-  );
-  const media = element('div', 'room-media');
-  media.append(cover(gallery), element('span', 'cover-label', '전시 예시 이미지'));
-  intro.append(copy, media);
-  const collection = element('section', 'collection');
-  collection.setAttribute('aria-labelledby', 'collection-title');
-  const heading = element('h2', 'collection-title', '전시 작품');
-  heading.id = 'collection-title';
-  collection.append(heading);
-  const works = gallery.works.map(workCard).filter(Boolean);
-  if (works.length) {
-    const list = element('ul', 'works');
-    list.append(...works);
-    collection.append(list);
-  } else {
-    collection.append(element('p', 'empty', '작품을 준비 중입니다.'));
-  }
-  main.className = 'room-view';
-  main.replaceChildren(back, intro, collection);
-  footNote.textContent = exhibitionTitle;
+  const intro=element('div','exhibit-header');
+  const name=element('div','exhibit-name');
+  name.append(englishLabel(gallery),element('h1','room-title',gallery.title));
+  intro.append(name,element('p','room-tagline',gallery.tagline));
+  const list=element('ul','works');
+  list.classList.toggle('game-room',gallery.id==='game');
+  if(gallery.id==='game')intro.lastChild.textContent=gallery.tagline+' · '+gallery.works.length+'개 작품';
+  list.append(...gallery.works.map(workCard));
+  main.className='room-view';
+  main.style.setProperty('--room-color',gallery.color);
+  main.replaceChildren(backTo('#home','‹  전체 작품관'),intro,list);
+  footNote.textContent='작품을 선택하면 크게 볼 수 있어요.';
   homeLink.removeAttribute('aria-current');
-  document.title = gallery.title + ' | ' + exhibitionTitle;
+  document.title=gallery.title+' | '+exhibitionTitle;
 }
-
-function renderRoute(focusContent = false) {
-  const gallery = galleries.find(item => '#' + item.id === location.hash);
-  if (gallery) renderGallery(gallery);
-  else renderHome();
-
-  if (focusContent) {
-    window.scrollTo(0, 0);
-    const returnCard = previousGallery && main.querySelector('a[href="#' + previousGallery.id + '"]');
-    (gallery ? main : returnCard || main).focus({ preventScroll: Boolean(gallery) });
+function penguinPoster(work) {
+  const poster=element('button','penguin-poster');
+  poster.type='button';
+  poster.setAttribute('aria-label',work.title+' 애니메이션 다시 보기');
+  poster.style.backgroundImage='url("'+work.poster+'")';
+  const copy=element('span','copy');
+  const title=element('span','poster-title');
+  title.append(element('span','jump','펭귄'),element('span','dash','대시'));
+  copy.append(element('span','eyebrow','ICE RUN ADVENTURE'),title);
+  const keys=element('span','keys');
+  keys.append(element('b','','화면 터치'),element('i','','또는'),element('b','','SPACE'),' → ',element('strong','','점프!'));
+  poster.append(copy,element('span','goal','얼음 가시를 넘어 결승선까지!'),keys);
+  poster.addEventListener('click',()=>{
+    for(const animation of poster.getAnimations({subtree:true})){
+      animation.currentTime=0;
+      animation.play();
+    }
+  });
+  return poster;
+}
+function renderWork(gallery,index) {
+  const work=gallery.works[index];
+  const toolbar=element('div','piece-nav');
+  const previous=backTo('#'+gallery.id+'/'+((index+gallery.works.length-1)%gallery.works.length+1),'‹  이전');
+  const next=backTo('#'+gallery.id+'/'+((index+1)%gallery.works.length+1),'다음  ›');
+  toolbar.append(backTo('#'+gallery.id,'‹  '+gallery.title),previous,element('span','piece-position',(index+1)+' / '+gallery.works.length),next);
+  const stage=element('section','piece-stage');
+  const figure=element('div','piece-media');
+  const info=element('div','piece-info');
+  info.append(element('p','piece-category',work.author+'  ·  '+work.category),element('h1','piece-title',work.title));
+  if(work.poster){
+    figure.classList.add('poster-stage');
+    figure.append(penguinPoster(work));
+  }else if(work.kind==='video'){
+    const video=element('video','piece-asset');
+    video.controls=true;
+    video.playsInline=true;
+    video.loop=true;
+    video.muted=true;
+    video.poster=work.thumbnail;
+    video.src=work.url;
+    video.setAttribute('aria-label',work.title);
+    figure.append(video);
+    video.play().catch(()=>{video.controls=true});
+    info.append(element('p','piece-note','소리는 재생 화면에서 켤 수 있어요.'));
+  } else {
+    const image=element('img','piece-asset');
+    image.src=work.kind==='image'?work.url:work.thumbnail;
+    image.alt=work.title;
+    figure.append(image);
+    if(work.kind==='image'){
+      const zoom=element('button','launch','확대해서 보기');
+      zoom.type='button';
+      function toggleZoom(){
+        const on=figure.classList.toggle('zoomed');
+        zoom.textContent=on?'화면에 맞추기':'확대해서 보기';
+        zoom.setAttribute('aria-pressed',String(on));
+        if(!on)figure.scrollTo(0,0);
+      }
+      image.addEventListener('click',toggleZoom);
+      zoom.addEventListener('click',toggleZoom);
+      info.append(zoom);
+    }
   }
-  previousGallery = gallery;
+  if(work.kind==='link'){
+      const action=gallery.id==='game'?'게임 시작':'웹앱 열기';
+      const launch=element('a','launch',action+' ↗');
+      launch.href=work.url;
+      launch.target='_blank';
+      launch.rel='noopener noreferrer';
+      info.append(launch,element('p','piece-note','새 탭에서 열립니다. 관람을 마치면 탭을 닫아 돌아오세요.'));
+      if(work.poster){
+        const replay=element('button','poster-replay','↻  다시 보기');
+        replay.type='button';
+        replay.onclick=()=>figure.querySelector('.penguin-poster').click();
+        info.insertBefore(replay,launch);
+      }
+  }
+  stage.append(figure,info);
+  main.className='piece-view';
+  main.style.setProperty('--room-color',gallery.color);
+  main.replaceChildren(toolbar,stage);
+  homeLink.removeAttribute('aria-current');
+  footNote.textContent=exhibitionTitle;
+  document.title=work.title+' | '+gallery.title;
 }
-
-document.querySelector('.skip').addEventListener('click', event => {
-  event.preventDefault();
-  main.focus();
+function renderRoute(focusContent=false){
+  const [id,part]=location.hash.slice(1).split('/');
+  const gallery=galleries.find(g=>g.id===id);
+  const index=Number(part)-1;
+  const player=main.querySelector('video');
+  if(player)player.pause();
+  if(gallery&&Number.isInteger(index)&&gallery.works[index])renderWork(gallery,index);
+  else if(gallery)renderGallery(gallery);
+  else renderHome();
+  if(focusContent){
+    window.scrollTo(0,0);
+    const target=previousGallery&&main.querySelector('a[href="#'+previousGallery.id+'"]');
+    (gallery?main:target||main).focus({preventScroll:true});
+  }
+  previousGallery=gallery;
+}
+homeLink.href='#home';
+document.addEventListener('keydown',event=>{
+  if(document.querySelector('dialog[open]')||event.target.matches('video'))return;
+  if(event.key==='Escape')location.hash=location.hash.split('/')[0]===location.hash?'home':location.hash.split('/')[0];
+  if(main.className==='piece-view'&&['ArrowRight','ArrowLeft'].includes(event.key)){
+    const links=main.querySelectorAll('.piece-nav a');
+    links[event.key==='ArrowRight'?2:1].click();
+  }
 });
-window.addEventListener('hashchange', () => renderRoute(true));
+
+document.querySelector('.skip').addEventListener('click',event=>{event.preventDefault();main.focus()});
+window.addEventListener('hashchange',()=>renderRoute(true));
+
+const themes = [
+  {id:'pixel',label:'픽셀 아케이드',colors:['#ffd76c','#8ae7ff','#ffaad8','#98f5e3','#d3bdff']},
+  {id:'paper',label:'종이 공방',colors:['#174cb1','#943418','#145d54','#9f2820','#174cb1']},
+  {id:'metal',label:'크롬 스튜디오',colors:['#ceff42','#ceff42','#ceff42','#ceff42','#ceff42']},
+  {id:'clay',label:'클레이 팝',colors:['#673b8a','#1e6262','#305896','#87424e','#78431d']},
+  {id:'ink',label:'블랙 잉크',colors:Array(5).fill('#ffdc68')}
+];
+const chooser = document.querySelector('.theme-choices');
+let activeTheme;
+let toggleReady=false;
+function themeArt(gallery) {
+  const order = galleries.indexOf(gallery);
+  const windowBox = element('div','art-window');
+  const sheet = element('img','art-source');
+  sheet.src = themeImages[activeTheme.id];
+  sheet.alt = '';
+  sheet.draggable = false;
+  sheet.style.setProperty('--col', order%2);
+  sheet.style.setProperty('--row', Math.floor(order/2));
+  windowBox.append(sheet);
+  return windowBox;
+}
+function useTheme(index) {
+  activeTheme = themes[index];
+  document.documentElement.dataset.skin = activeTheme.id;
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
+  galleries.forEach((g,j) => {g.color = activeTheme.colors[j]});
+  Array.from(chooser.children).forEach((btn,n)=>btn.setAttribute('aria-pressed', String(n===index)));
+  const hash = location.hash.slice(1).split('/')[0];
+  const open = galleries.find(g=>g.id===hash);
+  if (open) main.style.setProperty('--room-color',open.color);
+  if (toggleReady){ renderRoute(); document.dispatchEvent(new Event('themechanged')); }
+}
+themes.forEach((theme,index)=>{
+  const button=element('button','theme-btn');
+  button.type='button';button.setAttribute('aria-label',theme.label);
+  button.append(element('span','theme-num','0'+(index+1)),element('span','full-label',theme.label),element('span','short-label',['픽셀','종이','크롬','클레이','잉크'][index]));
+  button.addEventListener('click',()=>useTheme(index));
+  chooser.append(button);
+});
+const chosenStyle = new URLSearchParams(location.search).get('style') || 'ink';
+useTheme(Math.max(0,themes.findIndex(item=>item.id===chosenStyle)));
+
+
+toggleReady=true;
 renderRoute();
