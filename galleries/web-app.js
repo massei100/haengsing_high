@@ -37,6 +37,36 @@
       "url": "https://ahnsjclass.my.canva.site/dahaka5-ihe",
       "thumbnail": "thumbs/web-app-2.jpg",
       "author": "수빈"
+    },
+    {
+      "title": "그림작품센터",
+      "category": "작품 감상",
+      "kind": "link",
+      "author": "평안",
+      "thumbnail": "works/screen-161.jpg",
+      "url": "https://sites.google.com/goedu.kr/cat-love?usp=sharing",
+      "hook": "그림 한 점을 골라 나만의 감상평을 남겨 봐.",
+      "guide": "works/guide-4.jpg"
+    },
+    {
+      "title": "나의 웹앱 바로가기",
+      "category": "체험 안내",
+      "kind": "link",
+      "author": "수빈",
+      "thumbnail": "works/screen-41.jpg",
+      "url": "https://ahnsjclass.my.canva.site/cp6bdxqw4nnxwn0t",
+      "hook": "학생이 만든 웹앱의 첫 화면을 살펴봐.",
+      "presentation": true
+    },
+    {
+      "title": "웹앱 체험 안내",
+      "category": "체험 안내",
+      "kind": "link",
+      "author": "민호",
+      "thumbnail": "works/screen-43.jpg",
+      "url": "https://ahnsjclass.my.canva.site/cp6b8j37x7sx5nbp",
+      "hook": "학생이 만든 웹앱의 첫 화면을 살펴봐.",
+      "presentation": true
     }
   ],
 });

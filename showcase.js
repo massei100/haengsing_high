@@ -1,6 +1,6 @@
 (() => {
   const idleTime = 30_000;
-  const slideTime = 8_000;
+  const slideTime = 7_000;
   const dialog = document.querySelector('.showcase');
   const image = dialog.querySelector('.showcase-image');
   const label = dialog.querySelector('.showcase-label');
@@ -10,25 +10,15 @@
   const works = window.exhibitionGalleries.flatMap(gallery => gallery.works
     .filter(work => work.thumbnail && work.title?.trim())
     .map(work => ({
-      image: work.thumbnail,
+      image: work.guide || work.thumbnail,
       label: gallery.title,
       title: work.title,
       credit: work.author+'  ·  '+work.category,
     })));
-  // 게임과 나머지 네 작품관을 번갈아 보여 주고 모든 작품을 한 번씩 소개한다.
-  const rooms = window.exhibitionGalleries;
-  const gameTitle = rooms.find(g => g.id === 'game').title;
-  const games = works.filter(work => work.label === gameTitle);
-  const otherRooms = rooms.filter(g => g.id !== 'game').map(g => works.filter(w => w.label === g.title));
-  const slides = [];
-  while (games.length || otherRooms.some(room => room.length)) {
-    for (const room of otherRooms) {
-      if (games.length) slides.push(games.shift());
-      if (room.length) slides.push(room.shift());
-    }
-  }
-  if (!slides.length) {
-    slides.push(...rooms.map(g => ({image:g.cover,label:'전시 예시 이미지',title:g.title,credit:g.tagline})));
+  const slides=[];
+  const queues=window.exhibitionGalleries.map(g=>works.filter(w=>w.label===g.title));
+  while(queues.some(row=>row.length)) {
+    for(const row of queues)if(row.length)slides.push(row.shift());
   }
   let index = 0;
   let idleTimer;

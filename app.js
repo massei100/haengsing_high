@@ -1,3 +1,58 @@
+function attachGuide(work,figure,info) {
+  const open=element('button','guide-open','게임 소개 포스터 보기');
+  open.type='button';
+  open.setAttribute('aria-haspopup','dialog');
+  const dialog=element('dialog','guide-modal');
+  dialog.setAttribute('aria-label',work.title+' 소개 포스터');
+  const bar=element('div','guide-bar');
+  const zoom=element('button','guide-tool','확대');
+  const close=element('button','guide-tool','닫기 ×');
+  zoom.type=close.type='button';
+  const title=element('strong','guide-title',work.title);
+  bar.append(title,zoom,close);
+  const sheet=element('div','guide-page');
+  const print=element('img','guide-image');
+  print.alt=work.title+' · 학생이 만든 작품 소개';
+  sheet.append(print);
+  dialog.append(bar,sheet);
+  function reset(){
+    sheet.classList.remove('large');
+    zoom.textContent='확대';
+    zoom.setAttribute('aria-pressed','false');
+    sheet.scrollTo(0,0);
+  }
+  open.onclick=()=>{
+    if(!print.src)print.src=work.guide;
+    dialog.showModal();
+    reset();
+  };
+  zoom.onclick=()=>{
+    if(sheet.classList.contains('large')){reset();return}
+    sheet.classList.add('large');
+    zoom.textContent='화면에 맞추기';
+    zoom.setAttribute('aria-pressed','true');
+  };
+  print.onclick=()=>zoom.click();
+  close.onclick=()=>dialog.close();
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+  info.append(open,dialog);
+}
+function mountPuzzle(work,figure,info) {
+  const action=element('button','launch','게임 시작');
+  action.type='button';
+  action.onclick=()=>{
+    
+    const run=element('iframe','piece-asset puzzle');
+    run.title=work.title;
+    run.setAttribute('sandbox','allow-scripts');
+    run.srcdoc=work.play;
+    figure.replaceChildren(run);
+    action.textContent='소개로 돌아가기';
+    action.onclick=()=>renderWork(galleries.find(g=>g.id==='game'),Number(location.hash.split('/')[1])-1);
+    run.focus();
+  };
+  info.append(action);
+}
 const galleries = window.exhibitionGalleries;
 const main = document.querySelector('main');
 const footNote = document.querySelector('#foot-note');
@@ -57,11 +112,14 @@ function workCard(work,index) {
   const link=element('a','work-link');
   link.href=location.hash+'/'+(index+1);
   const thumbnail=element('img','work-thumbnail');
+  thumbnail.loading='lazy';
+  thumbnail.decoding='async';
   thumbnail.src=work.thumbnail;
   thumbnail.alt='';
   const caption=element('div','work-caption');
   caption.append(element('h2','work-title',work.title),element('p','work-author',work.author+'  ·  '+work.category));
   link.append(thumbnail,caption);
+  if(work.guide)link.append(element('span','work-guide',work.kind==='link'?'포스터':'작품 소개'));
   item.append(link);
   return item;
 }
@@ -77,7 +135,7 @@ function renderGallery(gallery) {
   intro.append(name,element('p','room-tagline',gallery.tagline));
   const list=element('ul','works');
   list.classList.toggle('game-room',gallery.id==='game');
-  if(gallery.id==='game')intro.lastChild.textContent=gallery.tagline+' · '+gallery.works.length+'개 작품';
+  intro.lastChild.textContent=gallery.tagline+' · '+gallery.works.length+'개 작품';
   list.append(...gallery.works.map(workCard));
   main.className='room-view';
   main.style.setProperty('--room-color',gallery.color);
@@ -150,8 +208,10 @@ function renderWork(gallery,index) {
       info.append(zoom);
     }
   }
+  if(work.guide)attachGuide(work,figure,info);
+  if(work.play)mountPuzzle(work,figure,info);
   if(work.kind==='link'){
-      const action=gallery.id==='game'?'게임 시작':'웹앱 열기';
+      const action=work.presentation?'소개 보기':gallery.id==='game'?'게임 시작':'웹앱 열기';
       const launch=element('a','launch',action+' ↗');
       launch.href=work.url;
       launch.target='_blank';
@@ -173,6 +233,7 @@ function renderWork(gallery,index) {
   document.title=work.title+' | '+gallery.title;
 }
 function renderRoute(focusContent=false){
+  main.querySelector('dialog[open]')?.close();
   const [id,part]=location.hash.slice(1).split('/');
   const gallery=galleries.find(g=>g.id===id);
   const index=Number(part)-1;

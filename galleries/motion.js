@@ -37,6 +37,42 @@
       "url": "works/motion-2.mp4",
       "thumbnail": "thumbs/motion-2.jpg",
       "author": "평안"
+    },
+    {
+      "title": "공중 도시 파쿠르",
+      "kind": "video",
+      "url": "works/animation-44.mp4",
+      "category": "AI 영상",
+      "author": "도현",
+      "thumbnail": "works/animation-44.jpg",
+      "hook": "옥상에서 다음 건물로, 한 번에 갈 수 있을까?"
+    },
+    {
+      "title": "손을 흔드는 다방이",
+      "kind": "video",
+      "url": "works/animation-115.mp4",
+      "category": "애니메이티드 드로잉",
+      "author": "평안",
+      "thumbnail": "works/animation-115.jpg",
+      "hook": "한 장의 그림이 어떻게 움직이는지 봐."
+    },
+    {
+      "title": "힙합 댄스",
+      "kind": "video",
+      "url": "works/animation-116.mp4",
+      "category": "애니메이티드 드로잉",
+      "author": "민호",
+      "thumbnail": "works/animation-116.jpg",
+      "hook": "한 장의 그림이 어떻게 움직이는지 봐."
+    },
+    {
+      "title": "달리며 점프!",
+      "kind": "video",
+      "url": "works/animation-118.mp4",
+      "category": "애니메이티드 드로잉",
+      "author": "수빈",
+      "thumbnail": "works/animation-118.jpg",
+      "hook": "한 장의 그림이 어떻게 움직이는지 봐."
     }
   ],
 });
