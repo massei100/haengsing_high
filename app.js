@@ -276,21 +276,11 @@ document.addEventListener('keydown',event=>{
 document.querySelector('.skip').addEventListener('click',event=>{event.preventDefault();main.focus()});
 window.addEventListener('hashchange',()=>renderRoute(true));
 
-const themes = [
-  {id:'pixel',label:'픽셀 아케이드',colors:['#ffd76c','#8ae7ff','#ffaad8','#98f5e3','#d3bdff']},
-  {id:'paper',label:'종이 공방',colors:['#174cb1','#943418','#145d54','#9f2820','#174cb1']},
-  {id:'metal',label:'크롬 스튜디오',colors:['#ceff42','#ceff42','#ceff42','#ceff42','#ceff42']},
-  {id:'clay',label:'클레이 팝',colors:['#673b8a','#1e6262','#305896','#87424e','#78431d']},
-  {id:'ink',label:'블랙 잉크',colors:Array(5).fill('#ffdc68')}
-];
-const chooser = document.querySelector('.theme-choices');
-let activeTheme;
-let toggleReady=false;
 function themeArt(gallery) {
   const order = galleries.indexOf(gallery);
   const windowBox = element('div','art-window');
   const sheet = element('img','art-source');
-  sheet.src = themeImages[activeTheme.id];
+  sheet.src = 'themes/ink.png';
   sheet.alt = '';
   sheet.draggable = false;
   sheet.style.setProperty('--col', order%2);
@@ -298,27 +288,6 @@ function themeArt(gallery) {
   windowBox.append(sheet);
   return windowBox;
 }
-function useTheme(index) {
-  activeTheme = themes[index];
-  document.documentElement.dataset.skin = activeTheme.id;
-  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
-  galleries.forEach((g,j) => {g.color = activeTheme.colors[j]});
-  Array.from(chooser.children).forEach((btn,n)=>btn.setAttribute('aria-pressed', String(n===index)));
-  const hash = location.hash.slice(1).split('/')[0];
-  const open = galleries.find(g=>g.id===hash);
-  if (open) main.style.setProperty('--room-color',open.color);
-  if (toggleReady){ renderRoute(); document.dispatchEvent(new Event('themechanged')); }
-}
-themes.forEach((theme,index)=>{
-  const button=element('button','theme-btn');
-  button.type='button';button.setAttribute('aria-label',theme.label);
-  button.append(element('span','theme-num','0'+(index+1)),element('span','full-label',theme.label),element('span','short-label',['픽셀','종이','크롬','클레이','잉크'][index]));
-  button.addEventListener('click',()=>useTheme(index));
-  chooser.append(button);
-});
-const chosenStyle = new URLSearchParams(location.search).get('style') || 'ink';
-useTheme(Math.max(0,themes.findIndex(item=>item.id===chosenStyle)));
-
-
-toggleReady=true;
+document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
+galleries.forEach(g => {g.color = '#ffdc68'});
 renderRoute();
