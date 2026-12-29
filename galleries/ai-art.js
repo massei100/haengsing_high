@@ -210,15 +210,6 @@
       "hook": "다음 상자에는 어떤 피규어가 들었을까?"
     },
     {
-      "title": "미래의 나 · 우주인",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-75.jpg",
-      "thumbnail": "works/student-75.jpg",
-      "author": "이도현",
-      "hook": "우주로 떠나는 나를 상상해 봐."
-    },
-    {
       "title": "드림 시그널",
       "kind": "image",
       "category": "디지털 이미지",
