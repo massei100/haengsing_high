@@ -15,14 +15,6 @@
       "author": "수빈"
     },
     {
-      "title": "MBTI로 보는 농구게임 캐릭터",
-      "kind": "image",
-      "category": "브랜드 콘텐츠",
-      "thumbnail": "thumbs/basketball-mbti.jpg",
-      "url": "works/basketball-mbti.png",
-      "author": "민호"
-    },
-    {
       "title": "다방이 스튜디오",
       "kind": "image",
       "category": "홍보 포스터",
@@ -93,15 +85,6 @@
       "hook": "이미지 하나에 브랜드의 이름을 담았어."
     },
     {
-      "title": "그린오븐",
-      "kind": "image",
-      "category": "로고",
-      "url": "works/student-81.jpg",
-      "thumbnail": "works/student-81.jpg",
-      "author": "도현",
-      "hook": "이미지 하나에 브랜드의 이름을 담았어."
-    },
-    {
       "title": "냥냥프렌즈",
       "kind": "image",
       "category": "로고",
@@ -147,15 +130,6 @@
       "hook": "캐릭터가 어떤 제품에 등장할까?"
     },
     {
-      "title": "그린오븐 베이킹 세트",
-      "kind": "image",
-      "category": "브랜드 굿즈",
-      "url": "works/student-89.jpg",
-      "thumbnail": "works/student-89.jpg",
-      "author": "도현",
-      "hook": "캐릭터가 어떤 제품에 등장할까?"
-    },
-    {
       "title": "다방이와 함께하는 산책",
       "kind": "image",
       "category": "브랜드 굿즈",
@@ -189,15 +163,6 @@
       "url": "works/student-93.jpg",
       "thumbnail": "works/student-93.jpg",
       "author": "수빈",
-      "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
-    },
-    {
-      "title": "그린오븐 캐릭터",
-      "kind": "image",
-      "category": "캐릭터 시트",
-      "url": "works/student-94.jpg",
-      "thumbnail": "works/student-94.jpg",
-      "author": "도현",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     },
     {

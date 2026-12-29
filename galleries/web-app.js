@@ -12,7 +12,10 @@
       "category": "성향 테스트",
       "url": "https://ahnsjclass.my.canva.site/dahakqawtey",
       "thumbnail": "thumbs/web-app-4.jpg",
-      "author": "민호"
+      "author": "민호",
+      "guide": "works/basketball-mbti.png",
+      "guideLabel": "농구 캐릭터 MBTI 보기",
+      "guideAuthor": "민호"
     },
     {
       "title": "일정 관리와 투두리스트",
@@ -67,6 +70,36 @@
       "url": "https://ahnsjclass.my.canva.site/cp6b8j37x7sx5nbp",
       "hook": "학생이 만든 웹앱의 첫 화면을 살펴봐.",
       "presentation": true
+    },
+    {
+      "title": "고양이로 보는 MBTI",
+      "kind": "image",
+      "category": "성격 유형 인포그래픽",
+      "url": "works/student-60.jpg",
+      "thumbnail": "works/student-60.jpg",
+      "author": "평안",
+      "hook": "열여섯 고양이 중 내 성격과 닮은 고양이는?",
+      "section": "성격 유형 인포그래픽"
+    },
+    {
+      "title": "블록 캐릭터로 보는 MBTI",
+      "kind": "image",
+      "category": "성격 유형 인포그래픽",
+      "url": "works/student-61.jpg",
+      "thumbnail": "works/student-61.jpg",
+      "author": "평안",
+      "hook": "표정과 행동으로 알아보는 열여섯 가지 유형.",
+      "section": "성격 유형 인포그래픽"
+    },
+    {
+      "title": "아포칼립스에서 살아남는 16가지 유형",
+      "kind": "image",
+      "category": "성격 유형 인포그래픽",
+      "url": "works/student-63.jpg",
+      "thumbnail": "works/student-63.jpg",
+      "author": "도현",
+      "hook": "위기 속에서 나는 어떤 역할을 맡을까?",
+      "section": "성격 유형 인포그래픽"
     }
   ],
 });

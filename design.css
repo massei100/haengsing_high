@@ -290,3 +290,12 @@ body:has(.guide-modal[open]){overflow:hidden}
 @media(max-width:1050px) and (orientation:portrait){
  .room-view .game-room .work-link{height:100%}
 }
+/* AI participation and related materials */
+.intro .ai-credit{font-size:clamp(15px,min(1.22vw,2.24svh),26px);font-weight:500;line-height:1.5;letter-spacing:-.037em;color:var(--type);word-break:keep-all;text-wrap:balance;max-width:100%}
+[data-skin=ink] .intro .ai-credit{color:#f1ead8}
+.gallery-grid .intro:has(.ai-credit){gap:clamp(9px,1.75svh,27px)}
+.room-view .works .material-heading{grid-column:1/-1;display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 22px;list-style:none;border-top:1px solid var(--hair);padding-top:clamp(20px,2.4vw,36px);margin-top:clamp(10px,1.6vw,26px)}
+.material-title{font-size:clamp(21px,1.85vw,36px);line-height:1.38;letter-spacing:-.04em;color:var(--room-color);margin:0}
+.material-intro{font-size:clamp(15px,1.12vw,21px);font-weight:500;line-height:1.45;color:var(--type);margin:0}
+@media(orientation:portrait),(max-width:900px){.intro .ai-credit{font-size:clamp(14px,1.9vw,21px)}}
+@media(max-height:620px) and (orientation:landscape){.gallery-grid .intro:has(.ai-credit){gap:6px}.intro .ai-credit{font-size:clamp(13px,1.4vw,16px)}}

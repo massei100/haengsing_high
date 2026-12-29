@@ -165,33 +165,6 @@
       "hook": "내가 고른 선수들로 꾸민 경기 포스터."
     },
     {
-      "title": "고양이의 열여섯 가지 성격",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-60.jpg",
-      "thumbnail": "works/student-60.jpg",
-      "author": "평안",
-      "hook": "나와 가장 닮은 표정은 어느 쪽일까?"
-    },
-    {
-      "title": "블록 친구들의 성격",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-61.jpg",
-      "thumbnail": "works/student-61.jpg",
-      "author": "평안",
-      "hook": "모난 블록에도 저마다 다른 성격이 있어."
-    },
-    {
-      "title": "열여섯 가지 캐릭터",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-63.jpg",
-      "thumbnail": "works/student-63.jpg",
-      "author": "도현",
-      "hook": "같은 성격도 다른 캐릭터로 보일까?"
-    },
-    {
       "title": "농구장의 열기",
       "kind": "image",
       "category": "디지털 이미지",
@@ -226,33 +199,6 @@
       "thumbnail": "works/student-67.jpg",
       "author": "도현",
       "hook": "캐릭터의 실루엣을 따라가 봐."
-    },
-    {
-      "title": "별을 읽는 쥐",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-68.jpg",
-      "thumbnail": "works/student-68.jpg",
-      "author": "평안",
-      "hook": "작은 생쥐가 별을 연구하는 마법사가 됐어."
-    },
-    {
-      "title": "펭귄이 블록이 된다면",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-69.jpg",
-      "thumbnail": "works/student-69.jpg",
-      "author": "수빈",
-      "hook": "네모난 조각으로 펭귄을 표현했어."
-    },
-    {
-      "title": "타이탄",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-70.jpg",
-      "thumbnail": "works/student-70.jpg",
-      "author": "도현",
-      "hook": "갑옷 속에 숨은 디테일을 찾아 봐."
     },
     {
       "title": "별을 품은 고양이",
@@ -336,13 +282,13 @@
       "hook": "한 입 먹어 볼 용기 있어?"
     },
     {
-      "title": "상상 속 보드게임",
+      "title": "블록 펭귄 만들기",
       "kind": "image",
-      "category": "디지털 이미지",
+      "category": "제작 과정 인포그래픽",
       "url": "works/student-49.jpg",
       "thumbnail": "works/student-49.jpg",
       "author": "수빈",
-      "hook": "만화 한 컷이 게임판으로 바뀐다면?"
+      "hook": "흩어진 블록이 펭귄으로 바뀌는 과정을 살펴봐."
     },
     {
       "title": "초코 치킨버거",

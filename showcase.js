@@ -12,7 +12,7 @@
     .map(work => ({
       image: work.guide || work.thumbnail,
       label: gallery.title,
-      title: work.title,
+      title: work.guideLabel?'농구 캐릭터 MBTI':work.title,
       credit: work.author+'  ·  '+work.category,
     })));
   const slides=[];

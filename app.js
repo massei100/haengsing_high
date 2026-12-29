@@ -1,18 +1,18 @@
 function attachGuide(work,figure,info) {
-  const open=element('button','guide-open','게임 소개 포스터 보기');
+  const open=element('button','guide-open',work.guideLabel||'게임 소개 포스터 보기');
   open.type='button';
   open.setAttribute('aria-haspopup','dialog');
   const dialog=element('dialog','guide-modal');
-  dialog.setAttribute('aria-label',work.title+' 소개 포스터');
+  dialog.setAttribute('aria-label',work.guideLabel||work.title+' 소개 포스터');
   const bar=element('div','guide-bar');
   const zoom=element('button','guide-tool','확대');
   const close=element('button','guide-tool','닫기 ×');
   zoom.type=close.type='button';
-  const title=element('strong','guide-title',work.title);
+  const title=element('strong','guide-title',work.guideLabel||work.title);
   bar.append(title,zoom,close);
   const sheet=element('div','guide-page');
   const print=element('img','guide-image');
-  print.alt=work.title+' · 학생이 만든 작품 소개';
+  print.alt=work.guideLabel||work.title+' · 학생이 만든 작품 소개';
   sheet.append(print);
   dialog.append(bar,sheet);
   function reset(){
@@ -97,6 +97,7 @@ function renderHome() {
     element('h1', 'hero-title', '상상에서'),
   );
   intro.querySelector('h1').append(element('span','hero-end','창작으로'));
+  intro.append(element('p','ai-credit','학생들이 인공지능(AI)을 활용해 만든 작품입니다.'));
   const grid = element('nav', 'gallery-grid');
   grid.setAttribute('aria-label', '전시 작품관');
   grid.append(intro,...galleries.map(galleryCard));
@@ -119,7 +120,7 @@ function workCard(work,index) {
   const caption=element('div','work-caption');
   caption.append(element('h2','work-title',work.title),element('p','work-author',work.author+'  ·  '+work.category));
   link.append(thumbnail,caption);
-  if(work.guide)link.append(element('span','work-guide',work.kind==='link'?'포스터':'작품 소개'));
+  if(work.guide)link.append(element('span','work-guide',work.guideLabel?'MBTI 성격표':work.kind==='link'?'포스터':'작품 소개'));
   item.append(link);
   return item;
 }
@@ -136,7 +137,20 @@ function renderGallery(gallery) {
   const list=element('ul','works');
   list.classList.toggle('game-room',gallery.id==='game');
   intro.lastChild.textContent=gallery.tagline+' · '+gallery.works.length+'개 작품';
-  list.append(...gallery.works.map(workCard));
+  const sectionStart=gallery.works.findIndex(work=>work.section);
+  if(sectionStart>0){
+    const count=gallery.works.length-sectionStart;
+    intro.lastChild.textContent=gallery.tagline+' · '+gallery.works.length+'개 작품';
+    const group=gallery.works[sectionStart].section;
+    const note=element('li','material-heading');
+    note.append(element('h2','material-title',group+' · '+count),
+                element('p','material-intro',gallery.id==='game'?'캐릭터의 모습과 기술을 담은 기획안입니다.':'그림을 확대해 유형별 특징을 비교해 보세요.'));
+    const cards=gallery.works.map(workCard);
+    cards.splice(sectionStart,0,note);
+    list.append(...cards);
+  }else{
+    list.append(...gallery.works.map(workCard));
+  }
   main.className='room-view';
   main.style.setProperty('--room-color',gallery.color);
   main.replaceChildren(backTo('#home','‹  전체 작품관'),intro,list);
