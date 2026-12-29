@@ -12,7 +12,7 @@
       "category": "브랜드 굿즈",
       "url": "works/personal-brand-3.png",
       "thumbnail": "thumbs/personal-brand-3.jpg",
-      "author": "수빈"
+      "author": "이수빈"
     },
     {
       "title": "다방이 스튜디오",
@@ -20,7 +20,7 @@
       "category": "홍보 포스터",
       "url": "works/personal-brand-1.png",
       "thumbnail": "thumbs/personal-brand-1.jpg",
-      "author": "평안"
+      "author": "이평안"
     },
     {
       "title": "PARKER",
@@ -28,7 +28,7 @@
       "category": "홍보 포스터",
       "url": "works/personal-brand-4.png",
       "thumbnail": "thumbs/personal-brand-4.jpg",
-      "author": "도현"
+      "author": "이도현"
     },
     {
       "title": "천사와 악마",
@@ -36,7 +36,7 @@
       "category": "손그림 캐릭터",
       "url": "works/student-51.jpg",
       "thumbnail": "works/student-51.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "손으로 직접 그린 캐릭터를 만나 봐."
     },
     {
@@ -45,7 +45,7 @@
       "category": "브랜드 굿즈",
       "url": "works/student-56.jpg",
       "thumbnail": "works/student-56.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "캐릭터가 어떤 제품에 등장할까?"
     },
     {
@@ -54,7 +54,7 @@
       "category": "브랜드 굿즈",
       "url": "works/student-58.jpg",
       "thumbnail": "works/student-58.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "캐릭터가 어떤 제품에 등장할까?"
     },
     {
@@ -63,7 +63,7 @@
       "category": "로고",
       "url": "works/student-78.jpg",
       "thumbnail": "works/student-78.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "이미지 하나에 브랜드의 이름을 담았어."
     },
     {
@@ -72,7 +72,7 @@
       "category": "로고",
       "url": "works/student-79.jpg",
       "thumbnail": "works/student-79.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "이미지 하나에 브랜드의 이름을 담았어."
     },
     {
@@ -81,7 +81,7 @@
       "category": "로고",
       "url": "works/student-80.jpg",
       "thumbnail": "works/student-80.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "이미지 하나에 브랜드의 이름을 담았어."
     },
     {
@@ -90,7 +90,7 @@
       "category": "로고",
       "url": "works/student-83.jpg",
       "thumbnail": "works/student-83.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "이미지 하나에 브랜드의 이름을 담았어."
     },
     {
@@ -99,7 +99,7 @@
       "category": "캐릭터 시트",
       "url": "works/student-84.jpg",
       "thumbnail": "works/student-84.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     },
     {
@@ -108,7 +108,7 @@
       "category": "브랜드 굿즈",
       "url": "works/student-86.jpg",
       "thumbnail": "works/student-86.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "캐릭터가 어떤 제품에 등장할까?"
     },
     {
@@ -117,16 +117,7 @@
       "category": "브랜드 굿즈",
       "url": "works/student-87.jpg",
       "thumbnail": "works/student-87.jpg",
-      "author": "도현",
-      "hook": "캐릭터가 어떤 제품에 등장할까?"
-    },
-    {
-      "title": "다방이와 함께하는 산책",
-      "kind": "image",
-      "category": "브랜드 굿즈",
-      "url": "works/student-90.jpg",
-      "thumbnail": "works/student-90.jpg",
-      "author": "평안",
+      "author": "이도현",
       "hook": "캐릭터가 어떤 제품에 등장할까?"
     },
     {
@@ -135,7 +126,7 @@
       "category": "브랜드 굿즈",
       "url": "works/student-91.jpg",
       "thumbnail": "works/student-91.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "캐릭터가 어떤 제품에 등장할까?"
     },
     {
@@ -144,7 +135,7 @@
       "category": "캐릭터 시트",
       "url": "works/student-92.jpg",
       "thumbnail": "works/student-92.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     },
     {
@@ -153,7 +144,7 @@
       "category": "캐릭터 시트",
       "url": "works/student-93.jpg",
       "thumbnail": "works/student-93.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     },
     {
@@ -162,7 +153,7 @@
       "category": "캐릭터 시트",
       "url": "works/student-96.jpg",
       "thumbnail": "works/student-96.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     },
     {
@@ -171,7 +162,7 @@
       "category": "캐릭터 시트",
       "url": "works/student-97.jpg",
       "thumbnail": "works/student-97.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     }
   ],

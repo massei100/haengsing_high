@@ -12,10 +12,10 @@
       "category": "성향 테스트",
       "url": "https://ahnsjclass.my.canva.site/dahakqawtey",
       "thumbnail": "thumbs/web-app-4.jpg",
-      "author": "민호",
+      "author": "이민호",
       "guide": "works/basketball-mbti.png",
       "guideLabel": "농구 캐릭터 MBTI 보기",
-      "guideAuthor": "민호"
+      "guideAuthor": "이민호"
     },
     {
       "title": "일정 관리와 투두리스트",
@@ -23,7 +23,7 @@
       "category": "일정 플래너",
       "url": "https://ahnsjclass.my.canva.site/cp6c5smrmn34fcvk",
       "thumbnail": "thumbs/web-app-5.jpg",
-      "author": "평안"
+      "author": "이평안"
     },
     {
       "title": "Dayflow Ultimate",
@@ -31,7 +31,7 @@
       "category": "개인 일정 관리",
       "url": "https://dodo929.my.canva.site/dayflow-ultimate",
       "thumbnail": "thumbs/web-app-1.jpg",
-      "author": "도현"
+      "author": "이도현"
     },
     {
       "title": "마인크래프트 캐릭터 심리테스트",
@@ -39,13 +39,13 @@
       "category": "성향 테스트",
       "url": "https://ahnsjclass.my.canva.site/dahaka5-ihe",
       "thumbnail": "thumbs/web-app-2.jpg",
-      "author": "수빈"
+      "author": "이수빈"
     },
     {
       "title": "그림작품센터",
       "category": "작품 감상",
       "kind": "link",
-      "author": "평안",
+      "author": "이평안",
       "thumbnail": "works/screen-161.jpg",
       "url": "https://sites.google.com/goedu.kr/cat-love?usp=sharing",
       "hook": "그림 한 점을 골라 나만의 감상평을 남겨 봐.",
@@ -55,7 +55,7 @@
       "title": "나의 웹앱 바로가기",
       "category": "체험 안내",
       "kind": "link",
-      "author": "수빈",
+      "author": "이수빈",
       "thumbnail": "works/screen-41.jpg",
       "url": "https://ahnsjclass.my.canva.site/cp6bdxqw4nnxwn0t",
       "hook": "학생이 만든 웹앱의 첫 화면을 살펴봐.",
@@ -65,7 +65,7 @@
       "title": "웹앱 체험 안내",
       "category": "체험 안내",
       "kind": "link",
-      "author": "민호",
+      "author": "이민호",
       "thumbnail": "works/screen-43.jpg",
       "url": "https://ahnsjclass.my.canva.site/cp6b8j37x7sx5nbp",
       "hook": "학생이 만든 웹앱의 첫 화면을 살펴봐.",
@@ -77,7 +77,7 @@
       "category": "성격 유형 인포그래픽",
       "url": "works/student-60.jpg",
       "thumbnail": "works/student-60.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "열여섯 고양이 중 내 성격과 닮은 고양이는?",
       "section": "성격 유형 인포그래픽"
     },
@@ -87,7 +87,7 @@
       "category": "성격 유형 인포그래픽",
       "url": "works/student-61.jpg",
       "thumbnail": "works/student-61.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "표정과 행동으로 알아보는 열여섯 가지 유형.",
       "section": "성격 유형 인포그래픽"
     },
@@ -97,7 +97,7 @@
       "category": "성격 유형 인포그래픽",
       "url": "works/student-63.jpg",
       "thumbnail": "works/student-63.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "위기 속에서 나는 어떤 역할을 맡을까?",
       "section": "성격 유형 인포그래픽"
     }

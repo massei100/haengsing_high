@@ -12,7 +12,7 @@
       "category": "애니메이티드 드로잉",
       "url": "works/motion-3.mp4",
       "thumbnail": "thumbs/motion-3.jpg",
-      "author": "도현"
+      "author": "이도현"
     },
     {
       "title": "초원을 달리는 강아지",
@@ -20,7 +20,7 @@
       "category": "AI 영상",
       "url": "works/motion-5.mp4",
       "thumbnail": "thumbs/motion-5.jpg",
-      "author": "수빈"
+      "author": "이수빈"
     },
     {
       "title": "딸기 햄버거의 탄생",
@@ -28,7 +28,7 @@
       "category": "AI 영상",
       "url": "works/motion-4.mp4",
       "thumbnail": "thumbs/motion-4.jpg",
-      "author": "민호"
+      "author": "이민호"
     },
     {
       "title": "노래하는 고양이",
@@ -36,14 +36,14 @@
       "category": "AI 영상",
       "url": "works/motion-2.mp4",
       "thumbnail": "thumbs/motion-2.jpg",
-      "author": "평안"
+      "author": "이평안"
     },
     {
       "title": "공중 도시 파쿠르",
       "kind": "video",
       "url": "works/animation-44.mp4",
       "category": "AI 영상",
-      "author": "도현",
+      "author": "이도현",
       "thumbnail": "works/animation-44.jpg",
       "hook": "옥상에서 다음 건물로, 한 번에 갈 수 있을까?"
     },
@@ -52,7 +52,7 @@
       "kind": "video",
       "url": "works/animation-115.mp4",
       "category": "애니메이티드 드로잉",
-      "author": "평안",
+      "author": "이평안",
       "thumbnail": "works/animation-115.jpg",
       "hook": "한 장의 그림이 어떻게 움직이는지 봐."
     },
@@ -61,7 +61,7 @@
       "kind": "video",
       "url": "works/animation-116.mp4",
       "category": "애니메이티드 드로잉",
-      "author": "민호",
+      "author": "이민호",
       "thumbnail": "works/animation-116.jpg",
       "hook": "한 장의 그림이 어떻게 움직이는지 봐."
     },
@@ -70,7 +70,7 @@
       "kind": "video",
       "url": "works/animation-118.mp4",
       "category": "애니메이티드 드로잉",
-      "author": "수빈",
+      "author": "이수빈",
       "thumbnail": "works/animation-118.jpg",
       "hook": "한 장의 그림이 어떻게 움직이는지 봐."
     }

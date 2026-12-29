@@ -12,7 +12,7 @@
       "category": "뜨개 인형",
       "url": "works/ai-art-1.png",
       "thumbnail": "thumbs/ai-art-1.jpg",
-      "author": "평안"
+      "author": "이평안"
     },
     {
       "title": "F1 야간 레이스",
@@ -20,7 +20,7 @@
       "category": "자동차 이미지",
       "thumbnail": "thumbs/night-race.jpg",
       "url": "works/night-race.png",
-      "author": "도현"
+      "author": "이도현"
     },
     {
       "title": "꽃밭에서 만난 친구",
@@ -28,7 +28,7 @@
       "category": "동물 일러스트",
       "thumbnail": "thumbs/pets.jpg",
       "url": "works/pets.png",
-      "author": "수빈"
+      "author": "이수빈"
     },
     {
       "title": "아이오닉 5",
@@ -36,7 +36,7 @@
       "category": "제품 이미지",
       "thumbnail": "thumbs/electric-car.jpg",
       "url": "works/electric-car.jpg",
-      "author": "민호"
+      "author": "이민호"
     },
     {
       "title": "고양이 후드를 쓴 고양이",
@@ -44,7 +44,7 @@
       "category": "AI 일러스트",
       "url": "works/student-102.jpg",
       "thumbnail": "works/student-102.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "보송한 모자 아래 진짜 귀는 어디에 있을까?"
     },
     {
@@ -53,7 +53,7 @@
       "category": "AI 일러스트",
       "url": "works/student-103.jpg",
       "thumbnail": "works/student-103.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "꽃잎이 내리는 공원에 고양이가 자리를 잡았어."
     },
     {
@@ -62,7 +62,7 @@
       "category": "AI 일러스트",
       "url": "works/student-104.jpg",
       "thumbnail": "works/student-104.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "점과 선 몇 개만으로 표정이 드러나는 순간."
     },
     {
@@ -71,7 +71,7 @@
       "category": "AI 일러스트",
       "url": "works/student-105.jpg",
       "thumbnail": "works/student-105.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "무대의 열기를 한 장에 담아 봤어."
     },
     {
@@ -80,7 +80,7 @@
       "category": "AI 일러스트",
       "url": "works/student-106.jpg",
       "thumbnail": "works/student-106.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "카드 속에 어떤 상징이 숨어 있을까?"
     },
     {
@@ -89,7 +89,7 @@
       "category": "AI 일러스트",
       "url": "works/student-109.jpg",
       "thumbnail": "works/student-109.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "고양이와 의자에 같은 꽃이 피었어."
     },
     {
@@ -98,7 +98,7 @@
       "category": "AI 일러스트",
       "url": "works/student-111.jpg",
       "thumbnail": "works/student-111.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "강아지가 무엇을 보고 있을까?"
     },
     {
@@ -107,7 +107,7 @@
       "category": "디지털 이미지",
       "url": "works/student-52.jpg",
       "thumbnail": "works/student-52.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "코끝부터 꼬리까지 포근한 털실 한 올."
     },
     {
@@ -116,7 +116,7 @@
       "category": "디지털 이미지",
       "url": "works/student-53.jpg",
       "thumbnail": "works/student-53.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "반짝이는 털실로 토끼를 만들면?"
     },
     {
@@ -125,7 +125,7 @@
       "category": "디지털 이미지",
       "url": "works/student-54.jpg",
       "thumbnail": "works/student-54.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "손바닥만 한 펭귄이 인사를 건네."
     },
     {
@@ -134,7 +134,7 @@
       "category": "디지털 이미지",
       "url": "works/student-55.jpg",
       "thumbnail": "works/student-55.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "호랑이의 줄무늬를 실로 표현했어."
     },
     {
@@ -143,7 +143,7 @@
       "category": "디지털 이미지",
       "url": "works/student-59.jpg",
       "thumbnail": "works/student-59.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "내가 고른 선수들로 꾸민 경기 포스터."
     },
     {
@@ -152,7 +152,7 @@
       "category": "디지털 이미지",
       "url": "works/student-64.jpg",
       "thumbnail": "works/student-64.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "관중석에서 내려다본 코트를 찾아 봐."
     },
     {
@@ -161,7 +161,7 @@
       "category": "디지털 이미지",
       "url": "works/student-65.jpg",
       "thumbnail": "works/student-65.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "달콤한 놀이공원이 문을 열었어."
     },
     {
@@ -170,7 +170,7 @@
       "category": "디지털 이미지",
       "url": "works/student-66.jpg",
       "thumbnail": "works/student-66.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "밤하늘을 병 속에 넣을 수 있다면?"
     },
     {
@@ -179,7 +179,7 @@
       "category": "디지털 이미지",
       "url": "works/student-67.jpg",
       "thumbnail": "works/student-67.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "캐릭터의 실루엣을 따라가 봐."
     },
     {
@@ -188,7 +188,7 @@
       "category": "디지털 이미지",
       "url": "works/student-71.jpg",
       "thumbnail": "works/student-71.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "고양이의 몸에 작은 우주가 펼쳐져."
     },
     {
@@ -197,7 +197,7 @@
       "category": "디지털 이미지",
       "url": "works/student-72.jpg",
       "thumbnail": "works/student-72.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "펭귄과 함께 담긴 소품을 찾아 봐."
     },
     {
@@ -206,7 +206,7 @@
       "category": "디지털 이미지",
       "url": "works/student-74.jpg",
       "thumbnail": "works/student-74.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "다음 상자에는 어떤 피규어가 들었을까?"
     },
     {
@@ -215,7 +215,7 @@
       "category": "디지털 이미지",
       "url": "works/student-75.jpg",
       "thumbnail": "works/student-75.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "우주로 떠나는 나를 상상해 봐."
     },
     {
@@ -224,7 +224,7 @@
       "category": "디지털 이미지",
       "url": "works/student-77.jpg",
       "thumbnail": "works/student-77.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "카메라가 작은 장난감이 됐어."
     },
     {
@@ -233,7 +233,7 @@
       "category": "디지털 이미지",
       "url": "works/student-45.jpg",
       "thumbnail": "works/student-45.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "딸기와 초코 중 네 선택은?"
     },
     {
@@ -242,7 +242,7 @@
       "category": "디지털 이미지",
       "url": "works/student-47.jpg",
       "thumbnail": "works/student-47.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "같은 공간에서 달라진 부분을 찾아 봐."
     },
     {
@@ -251,7 +251,7 @@
       "category": "디지털 이미지",
       "url": "works/student-48.jpg",
       "thumbnail": "works/student-48.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "한 입 먹어 볼 용기 있어?"
     },
     {
@@ -260,7 +260,7 @@
       "category": "제작 과정 인포그래픽",
       "url": "works/student-49.jpg",
       "thumbnail": "works/student-49.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "흩어진 블록이 펭귄으로 바뀌는 과정을 살펴봐."
     },
     {
@@ -269,7 +269,7 @@
       "category": "디지털 이미지",
       "url": "works/student-50.jpg",
       "thumbnail": "works/student-50.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "치킨과 초콜릿을 한 입에 먹는다면?"
     },
     {
@@ -278,7 +278,7 @@
       "category": "3D 캐릭터 원화",
       "url": "works/student-14.jpg",
       "thumbnail": "works/student-14.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "앞에서 본 모습과 입체 모형을 비교해 봐."
     },
     {
@@ -287,7 +287,7 @@
       "category": "3D 캐릭터 원화",
       "url": "works/student-17.jpg",
       "thumbnail": "works/student-17.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "앞에서 본 모습과 입체 모형을 비교해 봐."
     },
     {
@@ -296,7 +296,7 @@
       "category": "3D 캐릭터 원화",
       "url": "works/student-29.jpg",
       "thumbnail": "works/student-29.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "앞에서 본 모습과 입체 모형을 비교해 봐."
     },
     {
@@ -305,7 +305,7 @@
       "category": "3D 캐릭터 원화",
       "url": "works/student-30.jpg",
       "thumbnail": "works/student-30.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "앞에서 본 모습과 입체 모형을 비교해 봐."
     },
     {
@@ -314,7 +314,7 @@
       "category": "3D 캐릭터 원화",
       "url": "works/student-31.jpg",
       "thumbnail": "works/student-31.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "앞에서 본 모습과 입체 모형을 비교해 봐."
     },
     {
@@ -323,7 +323,7 @@
       "category": "3D 캐릭터 원화",
       "url": "works/student-32.jpg",
       "thumbnail": "works/student-32.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "앞에서 본 모습과 입체 모형을 비교해 봐."
     },
     {
@@ -332,7 +332,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-12.jpg",
       "thumbnail": "works/form-12.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -341,7 +341,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-13.jpg",
       "thumbnail": "works/form-13.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -350,7 +350,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-15.jpg",
       "thumbnail": "works/form-15.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -359,7 +359,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-16.jpg",
       "thumbnail": "works/form-16.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -368,7 +368,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-18.jpg",
       "thumbnail": "works/form-18.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -377,7 +377,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-19.jpg",
       "thumbnail": "works/form-19.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -386,7 +386,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-20.jpg",
       "thumbnail": "works/form-20.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -395,7 +395,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-21.jpg",
       "thumbnail": "works/form-21.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -404,7 +404,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-22.jpg",
       "thumbnail": "works/form-22.jpg",
-      "author": "민호",
+      "author": "이민호",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -413,7 +413,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-23.jpg",
       "thumbnail": "works/form-23.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -422,7 +422,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-24.jpg",
       "thumbnail": "works/form-24.jpg",
-      "author": "평안",
+      "author": "이평안",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -431,16 +431,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-25.jpg",
       "thumbnail": "works/form-25.jpg",
-      "author": "수빈",
-      "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
-    },
-    {
-      "title": "음악을 듣는 고양이",
-      "kind": "image",
-      "category": "3D 모델 렌더링",
-      "url": "works/form-26.jpg",
-      "thumbnail": "works/form-26.jpg",
-      "author": "수빈",
+      "author": "이수빈",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     },
     {
@@ -449,7 +440,7 @@
       "category": "3D 모델 렌더링",
       "url": "works/form-28.jpg",
       "thumbnail": "works/form-28.jpg",
-      "author": "도현",
+      "author": "이도현",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
     }
   ],
