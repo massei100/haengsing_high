@@ -93,15 +93,6 @@
       "hook": "고양이와 의자에 같은 꽃이 피었어."
     },
     {
-      "title": "한옥의 아침",
-      "kind": "image",
-      "category": "AI 일러스트",
-      "url": "works/student-110.jpg",
-      "thumbnail": "works/student-110.jpg",
-      "author": "평안",
-      "hook": "창밖의 풍경과 한복의 색을 함께 봐."
-    },
-    {
       "title": "잔디 위의 강아지",
       "kind": "image",
       "category": "AI 일러스트",
@@ -217,15 +208,6 @@
       "thumbnail": "works/student-72.jpg",
       "author": "수빈",
       "hook": "펭귄과 함께 담긴 소품을 찾아 봐."
-    },
-    {
-      "title": "작은 한복 인형",
-      "kind": "image",
-      "category": "디지털 이미지",
-      "url": "works/student-73.jpg",
-      "thumbnail": "works/student-73.jpg",
-      "author": "평안",
-      "hook": "한복을 입은 아이를 장난감으로 바꿨어."
     },
     {
       "title": "랜덤 콤보",

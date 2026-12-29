@@ -85,15 +85,6 @@
       "hook": "이미지 하나에 브랜드의 이름을 담았어."
     },
     {
-      "title": "냥냥프렌즈",
-      "kind": "image",
-      "category": "로고",
-      "url": "works/student-82.jpg",
-      "thumbnail": "works/student-82.jpg",
-      "author": "도현",
-      "hook": "이미지 하나에 브랜드의 이름을 담았어."
-    },
-    {
       "title": "PARKER",
       "kind": "image",
       "category": "로고",
@@ -163,15 +154,6 @@
       "url": "works/student-93.jpg",
       "thumbnail": "works/student-93.jpg",
       "author": "수빈",
-      "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
-    },
-    {
-      "title": "노란 고양이",
-      "kind": "image",
-      "category": "캐릭터 시트",
-      "url": "works/student-95.jpg",
-      "thumbnail": "works/student-95.jpg",
-      "author": "도현",
       "hook": "같은 캐릭터의 달라지는 표정을 찾아 봐."
     },
     {
