@@ -102,15 +102,6 @@
       "hook": "강아지가 무엇을 보고 있을까?"
     },
     {
-      "title": "한복을 입은 아이",
-      "kind": "image",
-      "category": "AI 일러스트",
-      "url": "works/student-113.jpg",
-      "thumbnail": "works/student-113.jpg",
-      "author": "평안",
-      "hook": "한옥 처마 아래 밝은 인사를 건네는 아이."
-    },
-    {
       "title": "뜨개 고양이",
       "kind": "image",
       "category": "디지털 이미지",
