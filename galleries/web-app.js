@@ -46,8 +46,8 @@
       "category": "작품 감상",
       "kind": "link",
       "author": "이평안",
-      "thumbnail": "works/screen-161.jpg",
-      "url": "https://sites.google.com/goedu.kr/cat-love?usp=sharing",
+      "thumbnail": "works/padlet-1230-art.webp",
+      "url": "https://sites.google.com/goedu.kr/leepa/full-page-embed",
       "hook": "그림 한 점을 골라 나만의 감상평을 남겨 봐.",
       "guide": "works/guide-4.jpg"
     },
@@ -100,6 +100,15 @@
       "author": "이도현",
       "hook": "위기 속에서 나는 어떤 역할을 맡을까?",
       "section": "성격 유형 인포그래픽"
+    },
+    {
+      "title": "시계 탐험대",
+      "category": "아날로그 시계 연습",
+      "kind": "link",
+      "author": "이수빈",
+      "thumbnail": "works/padlet-1230-time.webp",
+      "url": "https://sites.google.com/goedu.kr/ticktock?usp=sharing",
+      "hook": "시곗바늘을 읽고 직접 돌려서 미션에 나온 시간을 맞혀 봐."
     }
   ],
 });

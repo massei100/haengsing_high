@@ -72,19 +72,20 @@
       "title": "잊혀진 자들의 메아리",
       "kind": "link",
       "category": "RPG",
-      "url": "https://01a2a09f-7f62-761e-bf35-4bb2bfa54f2d.arena.site/",
-      "thumbnail": "thumbs/game-1.jpg",
+      "url": "https://01a2ba3b-621e-756c-86f3-7efc9b4bcf10.arena.site/",
+      "thumbnail": "works/padlet-1230-echo.webp",
       "author": "이도현",
       "guide": "works/guide-5.jpg"
     },
     {
-      "title": "펭귄 균형 걷기",
+      "title": "펭귄 밸런스 워크",
       "kind": "link",
       "category": "균형 잡기",
       "url": "https://ahnsjclass.my.canva.site/dahd2jajltk",
-      "thumbnail": "thumbs/play-10.jpg",
+      "thumbnail": "works/padlet-1230-penguin.webp",
       "author": "이수빈",
-      "guide": "works/guide-10.jpg"
+      "guide": "works/padlet-1230-walk.webp",
+      "hook": "앞뒤로 기울기를 조절해 빙판 위에서 얼마나 멀리 걸을 수 있을까?"
     },
     {
       "title": "네온 펄스",
@@ -149,7 +150,8 @@
       "author": "이평안",
       "thumbnail": "works/screen-163.jpg",
       "url": "https://01a2ba72-838f-746c-b164-c185a128a2ba.arena.site/",
-      "hook": "세 가지 기체 중 네가 고를 한 대는?"
+      "hook": "세 가지 기체 중 네가 고를 한 대는?",
+      "guide": "works/padlet-1230-star.webp"
     },
     {
       "title": "스카이 스트라이크 1945",
@@ -267,6 +269,15 @@
       "author": "이도현",
       "hook": "호랑이 전사의 능력치와 기술을 비교해 봐.",
       "section": "게임 캐릭터 기획"
+    },
+    {
+      "title": "등불 원정대: 야시장 대소동",
+      "category": "생존 액션 RPG",
+      "kind": "link",
+      "author": "이민호",
+      "thumbnail": "works/padlet-1230-lantern.webp",
+      "url": "https://01a2c4c9-66a3-75ba-a389-79139d12618b.arena.site/",
+      "hook": "대원을 골라 야시장에 몰려오는 적을 피하고 보스에 도전해 봐."
     }
   ],
 });
