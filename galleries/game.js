@@ -241,36 +241,6 @@
       "hook": "젤리 블록으로 빈칸을 채워 한 줄을 완성해 봐."
     },
     {
-      "title": "별을 읽는 쥐",
-      "kind": "image",
-      "category": "게임 캐릭터 기획",
-      "url": "works/student-68.jpg",
-      "thumbnail": "works/student-68.jpg",
-      "author": "이평안",
-      "hook": "별빛 마법사의 능력과 소품을 찾아봐.",
-      "section": "게임 캐릭터 기획"
-    },
-    {
-      "title": "펭귄이 블록이 된다면",
-      "kind": "image",
-      "category": "게임 캐릭터 기획",
-      "url": "works/student-69.jpg",
-      "thumbnail": "works/student-69.jpg",
-      "author": "이수빈",
-      "hook": "이 캐릭터의 점프 기술을 골라 봐.",
-      "section": "게임 캐릭터 기획"
-    },
-    {
-      "title": "타이탄",
-      "kind": "image",
-      "category": "게임 캐릭터 기획",
-      "url": "works/student-70.jpg",
-      "thumbnail": "works/student-70.jpg",
-      "author": "이도현",
-      "hook": "호랑이 전사의 능력치와 기술을 비교해 봐.",
-      "section": "게임 캐릭터 기획"
-    },
-    {
       "title": "등불 원정대: 야시장 대소동",
       "category": "생존 액션 RPG",
       "kind": "link",

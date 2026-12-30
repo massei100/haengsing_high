@@ -433,6 +433,33 @@
       "thumbnail": "works/form-28.jpg",
       "author": "이도현",
       "hook": "입체로 만든 작품의 윤곽과 표면을 살펴봐."
+    },
+    {
+      "title": "별을 읽는 쥐",
+      "kind": "image",
+      "category": "AI 캐릭터 일러스트",
+      "url": "works/student-68.jpg",
+      "thumbnail": "works/student-68.jpg",
+      "author": "이평안",
+      "hook": "별빛 아래 망토와 지팡이에 새겨진 무늬를 찾아봐."
+    },
+    {
+      "title": "펭귄이 블록이 된다면",
+      "kind": "image",
+      "category": "AI 캐릭터 일러스트",
+      "url": "works/student-69.jpg",
+      "thumbnail": "works/student-69.jpg",
+      "author": "이수빈",
+      "hook": "블록으로 만든 펭귄의 앞모습과 뒷모습을 비교해 봐."
+    },
+    {
+      "title": "타이탄",
+      "kind": "image",
+      "category": "AI 캐릭터 일러스트",
+      "url": "works/student-70.jpg",
+      "thumbnail": "works/student-70.jpg",
+      "author": "이도현",
+      "hook": "호랑이의 줄무늬와 황금빛 갑옷이 어떻게 어울리는지 살펴봐."
     }
   ],
 });
